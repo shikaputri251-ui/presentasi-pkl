@@ -1,0 +1,311 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #252525;
+    background: #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #d71920;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #222222;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d71920;
+}
+
+/* COVER */
+.hero {
+    min-height: 90vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(120deg, #a90009, #e51e2a);
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #d71920;
+    margin-bottom: 18px;
+}
+
+.hero .eyebrow {
+    color: #ffdada;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ffdada;
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 18px;
+}
+
+.identity {
+    margin-top: 35px;
+    padding-left: 18px;
+    border-left: 3px solid white;
+}
+
+.identity p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.identity h3 {
+    font-size: 21px;
+    margin: 5px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 26px;
+    border-radius: 30px;
+    background: white;
+    color: #c91520;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* DEKORASI COVER */
+.hero-decoration {
+    width: 300px;
+    height: 300px;
+    position: relative;
+}
+
+.circle {
+    width: 280px;
+    height: 280px;
+    border: 35px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+}
+
+.circle-small {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+}
+
+.year {
+    position: absolute;
+    right: 0;
+    bottom: 20px;
+    padding: 18px 28px;
+    border-radius: 12px;
+    background: white;
+    color: #d71920;
+    font-size: 28px;
+    font-weight: 800;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* SECTION */
+.section {
+    min-height: 65vh;
+    padding: 100px 10%;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section h2 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.section h2 span {
+    color: #d71920;
+}
+
+.gray {
+    background: #f6f6f6;
+}
+
+/* KONTEN */
+.content-card {
+    max-width: 900px;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(0,0,0,0.06);
+    line-height: 1.9;
+}
+
+.content-card h3 {
+    margin-bottom: 15px;
+    color: #c91520;
+}
+
+.content-card p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* KARTU KEGIATAN */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.activity-card {
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+}
+
+.activity-card span {
+    color: #d71920;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.activity-card h3 {
+    margin: 15px 0 10px;
+    font-size: 18px;
+}
+
+.activity-card p {
+    color: #666666;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PENUTUP */
+.closing-section {
+    text-align: center;
+}
+
+.closing-card {
+    margin: 35px auto 0;
+}
+
+.closing-card h3 {
+    font-size: 25px;
+}
+
+.red-text {
+    color: #d71920 !important;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    padding: 25px;
+    background: #202020;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+}
